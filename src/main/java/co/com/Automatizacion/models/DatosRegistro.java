@@ -1,8 +1,4 @@
 package co.com.Automatizacion.models;
-
-
-import java.util.Date;
-
 public class DatosRegistro {
     private String name;
     private Double price;

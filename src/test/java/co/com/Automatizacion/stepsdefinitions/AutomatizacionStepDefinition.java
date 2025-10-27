@@ -7,10 +7,8 @@ import cucumber.api.java.es.Cuando;
 import cucumber.api.java.es.Entonces;
 import co.com.Automatizacion.tasks.AbrirPagina;
 import static net.serenitybdd.screenplay.actors.OnStage.theActorInTheSpotlight;
-import cucumber.api.DataTable;
 import java.util.List;
 import static net.serenitybdd.screenplay.GivenWhenThen.seeThat;
-import static org.hamcrest.Matchers.equalTo;
 
 public class AutomatizacionStepDefinition {
     @Dado("^que el usuario se encuentre en la pagina de pruebas en el modulo de productos$")

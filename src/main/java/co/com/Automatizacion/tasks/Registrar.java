@@ -6,10 +6,7 @@ import net.serenitybdd.core.steps.Instrumented;
 import net.serenitybdd.screenplay.Task;
 import net.serenitybdd.screenplay.actions.Click;
 import net.serenitybdd.screenplay.actions.Enter;
-import org.apache.commons.lang3.RandomStringUtils;
 import net.serenitybdd.screenplay.Actor;
-
-
 import java.util.List;
 import static co.com.Automatizacion.userinterface.Registrar.*;
 import static net.serenitybdd.screenplay.actors.OnStage.theActorInTheSpotlight;
@@ -23,7 +20,6 @@ public class Registrar implements Task {
         return Instrumented.instanceOf(Registrar.class).withProperties(datos);
     }
 
-    String Numero= RandomStringUtils.random(2,false,true);
 
     @Override
     public <T extends Actor>void performAs(T actor){

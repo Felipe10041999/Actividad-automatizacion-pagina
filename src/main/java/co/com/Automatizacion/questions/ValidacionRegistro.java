@@ -28,7 +28,7 @@ public class ValidacionRegistro implements Question<Boolean> {
                     return true;
                 }
             }
-            logger.warn("El producto o fue encontrado", texto);
+            logger.warn("El producto no fue encontrado", texto);
             return false;
 
         }catch(Exception e){
